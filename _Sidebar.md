@@ -1,3 +1,3 @@
 - Protocols
   - [I2C](I2C)
-  - [SPI](SPI)
+  - [SPI](Serial-Peripheral-Interface-(SPI))
