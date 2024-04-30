@@ -1,5 +1,7 @@
 - Microcontrollers
   - [Arduino UNO R3](Arduino-UNO-R3)
+- Input Devices
+  - [Membrane Keypad](Membrane-Keypad)
 - Protocols
   - [I2C](I2C)
   - [SPI](Serial-Peripheral-Interface-(SPI))
