@@ -9,7 +9,7 @@
 Download and run the nix install script:
 
 ```
-curl -L https://raw.githubusercontent.com/steppercontrol/planer_build/master/sh/nix_install_2.18.2 | sh
+curl -L https://raw.githubusercontent.com/steppercontrol/scon_build/master/sh/nix_install_2.18.2 | sh -s -- --daemon
 ```
 
 The expected output ends with:
@@ -49,15 +49,15 @@ nix develop
 ### Initialize the development environment
 
 ```
-planer init --shell --arduino-ide --arduino-core
+scon init --shell --arduino-ide
 ```
 
-### Configure a planer build directory
+### Configure a build directory
 
 #### Configure the build directory
 
 ```
-planer configure
+scon configure
 ```
 
 ## Build and run
@@ -74,19 +74,19 @@ nix develop
 #### Build
 
 ```
-planer build
+scon build
 ```
 
 #### Upload
 
 ```
-planer upload
+scon upload
 ```
 
 #### Monitor
 
 ```
-planer monitor
+scon monitor
 ```
 
 # Explanation
@@ -94,33 +94,33 @@ planer monitor
 ## nix package manager
 
 nix serves to provide reproducible development shells with the software
-prerequisites for building the planer system. The flake.nix file in the
+prerequisites for building the scon system. The flake.nix file in the
 planer repository describes the system's dependencies and build environment.
 With nix installed, the command `nix develop` enters a development shell with
 these dependencies available.
 
-## planer_build
+## scon_build
 
-The planer_build system provides a `planer` command with subcommands used to
+The scon_build system provides a `scon` command with subcommands used to
 take planer-related actions. For example:
 
-- `planer init` is used to initialize the development environment, including
+- `scon init` is used to initialize the development environment, including
   installing the Arduino CLI and configuring the Arduino IDE.
-- `planer configure` is used to initialize a build directory.
-- `planer build` is used to build the system into a configured directory.
+- `scon configure` is used to initialize a build directory.
+- `scon build` is used to build the system into a configured directory.
 
 ### Build directory
 
 Before building the system, a build directory must be initialized. The build
 directory is where all artifacts are placed, including Arduino programs, test
 programs, and debug information. After initialization, a build directory need
-not be reinitialized until a breaking change in the planer system or hardware or
+not be reinitialized until a breaking change in the scon system or hardware or
 software reconfiguration.
 
-- The command `planer configure` initializes the build directory `_build` inside
+- The command `scon configure` initializes the build directory `_build` inside
 - the current shell directory.
 - On initialization, the file `config.toml.default` is used as the
   configuration template. It is copied to `_build/config.toml` with more
   specific information added.
-- Subsequent invocations of `planer build` use `_build/config.toml`. Any changes
-  to this file are propagated the next time `planer build` is run.
+- Subsequent invocations of `scon build` use `_build/config.toml`. Any changes
+  to this file are propagated the next time `scon build` is run.
