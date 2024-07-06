@@ -46,18 +46,18 @@ git checkout build
 nix develop
 ```
 
-### Initialize the development environment
-
-```
-scon init --shell --arduino-ide
-```
-
 ### Configure a build directory
 
 #### Configure the build directory
 
 ```
 scon configure
+```
+
+### Initialize the development environment
+
+```
+scon init --shell --arduino-ide
 ```
 
 ## Build and run
