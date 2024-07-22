@@ -1,5 +1,6 @@
 - [Setup](Setup)
-- [To Do](To-Do)
+- Operation
+  - [Keypad input](Keypad-input)
 - Reference
   - Microcontrollers
     - [Arduino UNO R3](Arduino-UNO-R3)
@@ -8,3 +9,4 @@
   - Protocols
     - [I2C](I2C)
     - [SPI](Serial-Peripheral-Interface-(SPI))
+- [To Do](To-Do)
