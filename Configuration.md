@@ -1,7 +1,6 @@
 ## Production
 
 ```
-
 log_level = "INFO"
 
 [arduino]
@@ -30,6 +29,7 @@ cs = 6
 dc = 4
 reset = 5
 backlight = 7
+```
 
 ## Fritz's dev board
 
