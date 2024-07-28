@@ -48,10 +48,14 @@ nix develop
 
 ### Configure a build directory
 
+#### Create a configuration file
+
+Copy the contents of a [configuration](https://github.com/steppercontrol/scon_doc/wiki/Configuration) to a file (referred to as `$config_file` below).
+
 #### Configure the build directory
 
 ```
-scon configure
+scon configure --config $config_file
 ```
 
 ### Initialize the development environment
