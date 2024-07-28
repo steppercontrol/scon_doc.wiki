@@ -61,7 +61,7 @@ scon configure --config ~/config.toml
 ### Initialize the development environment
 
 ```
-scon init --shell --arduino-ide
+scon init --arduino-ide
 ```
 
 ## Build and run
