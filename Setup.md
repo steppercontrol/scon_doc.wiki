@@ -71,7 +71,7 @@ scon init --shell --arduino-ide
 ```
 cd $planer_repository_path
 git fetch
-git checkout build
+git checkout master
 nix develop
 ```
 
