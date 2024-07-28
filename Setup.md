@@ -50,12 +50,12 @@ nix develop
 
 #### Create a configuration file
 
-Copy the contents of a [configuration](https://github.com/steppercontrol/scon_doc/wiki/Configuration) to a file (referred to as `$config_file` below).
+Copy the contents of a [configuration](https://github.com/steppercontrol/scon_doc/wiki/Configuration) to a file (referred to as `~/config.toml` below).
 
 #### Configure the build directory
 
 ```
-scon configure --config $config_file
+scon configure --config ~/config.toml
 ```
 
 ### Initialize the development environment
