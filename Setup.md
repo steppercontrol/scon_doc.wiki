@@ -42,7 +42,7 @@ echo "experimental-features = nix-command flakes" >> ~/.config/nix/nix.conf
 ```
 cd $planer_repository_path
 git fetch
-git checkout build
+git checkout master
 nix develop
 ```
 
