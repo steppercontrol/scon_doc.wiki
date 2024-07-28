@@ -84,7 +84,7 @@ scon build
 #### Upload
 
 ```
-scon upload
+scon upload _build/Planer/Planer.ino.hex
 ```
 
 #### Monitor
