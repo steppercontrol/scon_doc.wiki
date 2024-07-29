@@ -1,33 +1,21 @@
+
 ## Modes
 ### Main
 
-* 0-9
+| Key | Operation |
+| -- | -- |
+| * 0-9 |  Edit the current input value. |
+| * A |  Move the planer head up by the current up increment value. |
 
-Edit the current input value.
+| * B |  Move the planer head down by the current down increment value. |
 
-* A
+| * C |  Toggle the sign of the current input value. |
 
-Move the planer head up by the current up increment value.
+| * D |  Change to calibration mode. |
 
-* B
+| * \* |  Change to main settings. |
 
-Move the planer head down by the current down increment value.
-
-* C
-
-Toggle the sign of the current input value.
-
-* D
-
-Change to calibration mode.
-
-* \*
-
-Change to main settings.
-
-* \#
-
-Move the planer head to the specified input position.
+| * \# |  Move the planer head to the specified input position. |
 
 ### Calibration
 
