@@ -1,5 +1,7 @@
 ## Production
 
+Pin 12 is currently used for the spare 20-key keypad wire.
+
 ```
 log_level = "INFO"
 
