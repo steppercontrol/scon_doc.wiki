@@ -20,3 +20,45 @@
 
 - down @ 80952: perfect -- 6746 steps is new 1 cm.
 - 111 F motor while running, 80 F power supply, 84 F driver, 80 F arduino Uno R4
+
+## 2024-09-01
+
+Some notes from discussion of all menus
+
+### e-stop
+
+`#` is unconditional software e-stop
+
+### calibration
+
+choice of linear/angular calibration determines whether linear or angular units
+are shown in all menus
+
+### linear calibration
+
+manually move to 1 cm, 2 cm, 5 cm, then use keys at each interval to
+store set point.
+
+while you hold up and down, it moves (no set increment)
+
+do math
+
+display margin of error somewhere
+
+cur pos and new pos show known distance valuese
+
+### power on
+
+start on main for degrees/linear
+
+### main degrees
+
+right - switch sign
+
+### POS memory
+
+can enter value into keypad
+
+### fine tuning
+
+test moving up and down by calibration increment of cm or deg
