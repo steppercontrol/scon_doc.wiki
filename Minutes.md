@@ -62,3 +62,22 @@ can enter value into keypad
 ### fine tuning
 
 test moving up and down by calibration increment of cm or deg
+
+## 2024-11-03
+
+- next priority is linear calibration on hardware
+- second priority is angular calibration
+
+### calibration work
+
+discussed calibration work
+
+#### linear calibration
+
+- linear calibration modified to redo max point, if feasible
+- may need to be able to edit all calibration points independently (later)
+
+#### angular calibration
+
+- 90 degree point is the first calibration
+- need hardware test soon to understand if 2-point steps per increment strategy works well
