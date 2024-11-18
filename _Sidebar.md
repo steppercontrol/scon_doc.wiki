@@ -9,4 +9,5 @@
   - Protocols
     - [I2C](I2C)
     - [SPI](Serial-Peripheral-Interface-(SPI))
+- [Testing](Testing)
 - [To Do](To-Do)
