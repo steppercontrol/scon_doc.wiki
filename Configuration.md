@@ -24,7 +24,7 @@ driver = "driver"
 pins = [9, 8, 0, 0]
 
 [display]
-controller = "PCD8544"  # "PCD8544" | "SSD1306"
+controller = "SSD1306"  # "PCD8544" | "SSD1306"
 buffer_mode = "1Page"  # "1Page" | "2Page" | "Full"
 clock = 13
 data = 11
@@ -46,8 +46,8 @@ board = "minima"
 port = "/dev/ttyACM0"
 
 [keypad]
-row_pins = [3, 2, 14, 15]
-column_pins = [16, 17, 18, 19]
+row_pins = [3, 2, 14, 15, 16]
+column_pins = [10, 19, 18, 17]
 # TODO not yet implemented
 driver = "digital"  # "digital" | "analog"
 
@@ -57,12 +57,12 @@ driver = "full4wire"
 pins = [8, 10, 9, 12]
 
 [display]
-controller = "PCD8544"  # "PCD8544" | "SSD1306"
+controller = "SSD1306"  # "PCD8544" | "SSD1306"
 buffer_mode = "1Page"  # "1Page" | "2Page" | "Full"
 clock = 13
 data = 11
-cs = 6
-dc = 4
+cs = 4
+dc = 6
 reset = 5
 backlight = 7
 ```
