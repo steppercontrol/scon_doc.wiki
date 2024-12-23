@@ -12,8 +12,9 @@ board = "minima"
 port = "/dev/ttyACM0"
 
 [keypad]
-row_pins = [3, 2, 14, 15]
-column_pins = [16, 17, 18, 19]
+row_pins = [3, 2, 14, 15, 16]
+column_pins = [12, 19, 18, 17]
+
 # TODO not yet implemented
 driver = "digital"  # "digital" | "analog"
 
