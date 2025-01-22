@@ -59,24 +59,24 @@ Repeat these test cases for new software versions.
 the following were tested and working
 
 ```
-788e5ff  /opt/scon/publish/latest/arduino-avr-nano/test/i2cwrapper_firmware/i2cwrapper_firmware.ino.eep
-61cd54f  /opt/scon/publish/latest/arduino-avr-nano/test/i2cwrapper_firmware/i2cwrapper_firmware.ino.elf
-0ede9fa  /opt/scon/publish/latest/arduino-avr-nano/test/i2cwrapper_firmware/i2cwrapper_firmware.ino.hex
-04aafd8  /opt/scon/publish/latest/arduino-avr-nano/test/i2cwrapper_firmware/i2cwrapper_firmware.ino.with_bootloader.bin
-1d430ee  /opt/scon/publish/latest/arduino-avr-nano/test/i2cwrapper_firmware/i2cwrapper_firmware.ino.with_bootloader.hex
+788e5ff  arduino-avr-nano/test/i2cwrapper_firmware/i2cwrapper_firmware.ino.eep
+61cd54f  arduino-avr-nano/test/i2cwrapper_firmware/i2cwrapper_firmware.ino.elf
+0ede9fa  arduino-avr-nano/test/i2cwrapper_firmware/i2cwrapper_firmware.ino.hex
+04aafd8  arduino-avr-nano/test/i2cwrapper_firmware/i2cwrapper_firmware.ino.with_bootloader.bin
+1d430ee  arduino-avr-nano/test/i2cwrapper_firmware/i2cwrapper_firmware.ino.with_bootloader.hex
 
-3a9d7ad  /opt/scon/publish/latest/arduino-renesas_uno-minima/test/display/st7789-2in-240x320/st7789-2in-240x320.ino.bin
-7aa4525  /opt/scon/publish/latest/arduino-renesas_uno-minima/test/display/st7789-2in-240x320/st7789-2in-240x320.ino.elf
-e5322aa  /opt/scon/publish/latest/arduino-renesas_uno-minima/test/display/st7789-2in-240x320/st7789-2in-240x320.ino.hex
-812685a  /opt/scon/publish/latest/arduino-renesas_uno-minima/test/display/st7789-2in-240x320/st7789-2in-240x320.ino.map
+3a9d7ad  arduino-renesas_uno-minima/test/display/st7789-2in-240x320/st7789-2in-240x320.ino.bin
+7aa4525  arduino-renesas_uno-minima/test/display/st7789-2in-240x320/st7789-2in-240x320.ino.elf
+e5322aa  arduino-renesas_uno-minima/test/display/st7789-2in-240x320/st7789-2in-240x320.ino.hex
+812685a  arduino-renesas_uno-minima/test/display/st7789-2in-240x320/st7789-2in-240x320.ino.map
 
-6caf9da  /opt/scon/publish/latest/arduino-renesas_uno-minima/test/keypad_i2c/controller/controller.ino.bin
-9ccc351  /opt/scon/publish/latest/arduino-renesas_uno-minima/test/keypad_i2c/controller/controller.ino.elf
-a555d08  /opt/scon/publish/latest/arduino-renesas_uno-minima/test/keypad_i2c/controller/controller.ino.hex
-1626745  /opt/scon/publish/latest/arduino-renesas_uno-minima/test/keypad_i2c/controller/controller.ino.map
+6caf9da  arduino-renesas_uno-minima/test/keypad_i2c/controller/controller.ino.bin
+9ccc351  arduino-renesas_uno-minima/test/keypad_i2c/controller/controller.ino.elf
+a555d08  arduino-renesas_uno-minima/test/keypad_i2c/controller/controller.ino.hex
+1626745  arduino-renesas_uno-minima/test/keypad_i2c/controller/controller.ino.map
 
-4eedcfa  /opt/scon/publish/latest/arduino-renesas_uno-minima/test/motor/basic/basic.ino.bin
-944ef02  /opt/scon/publish/latest/arduino-renesas_uno-minima/test/motor/basic/basic.ino.elf
-06a36f1  /opt/scon/publish/latest/arduino-renesas_uno-minima/test/motor/basic/basic.ino.hex
-c962aca  /opt/scon/publish/latest/arduino-renesas_uno-minima/test/motor/basic/basic.ino.map
+4eedcfa  arduino-renesas_uno-minima/test/motor/basic/basic.ino.bin
+944ef02  arduino-renesas_uno-minima/test/motor/basic/basic.ino.elf
+06a36f1  arduino-renesas_uno-minima/test/motor/basic/basic.ino.hex
+c962aca  arduino-renesas_uno-minima/test/motor/basic/basic.ino.map
 ```
